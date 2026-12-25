@@ -1,12 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.boumoudjerdjihed00_hub.twa",
-      "sha256_cert_fingerprints": [
-        "44:AD:B3:BA:DF:2D:21:FD:4B:FF:48:83:21:21:A5:A3:48:E5:1D:A7:F4:11:C7:E1:F1:0C:E4:E2:76:30:8B:B8"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.boumoudjerdjihed00_hub.twa",
+        "sha256_cert_fingerprints": ["B1:42:6C:0D:D5:6D:28:17:E0:C9:91:34:3C:83:CC:9B:39:87:5F:34:07:0E:10:29:E6:2A:C9:D4:BF:D3:3F:F3"]
+      }
+    }]
